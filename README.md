@@ -95,7 +95,7 @@ INVALID
 Test your program from the exercise folder with:
 
 ```bash
-python test_credit.py
+python check_credit.py
 ```
 
 (use `python3` instead of `python` if that is how you run Python on your computer).

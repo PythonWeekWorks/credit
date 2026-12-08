@@ -6,7 +6,7 @@ prints and tries to explain what is wrong.
 
 Run the tests from the exercise folder with:
 
-    python test_credit.py
+    python check_credit.py
 """
 
 import os
